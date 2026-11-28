@@ -1,0 +1,79 @@
+{
+  "cleaning": {
+    "raw_records": 38310226,
+    "clean_trips": 35574647,
+    "removed": 2735579,
+    "removed_pct": 7.14,
+    "removed_by_rule": {
+      "fare_amount <= 0 or null": {
+        "rows": 394503,
+        "pct_of_raw": 1.03
+      },
+      "trip_distance <= 0 or null": {
+        "rows": 726701,
+        "pct_of_raw": 1.9
+      },
+      "passenger_count < 1 or null": {
+        "rows": 1578064,
+        "pct_of_raw": 4.12
+      },
+      "total_amount <= 0 or null": {
+        "rows": 0,
+        "pct_of_raw": 0.0
+      },
+      "dropoff not after pickup": {
+        "rows": 1490,
+        "pct_of_raw": 0.0
+      },
+      "trip duration > 180 min": {
+        "rows": 34239,
+        "pct_of_raw": 0.09
+      },
+      "pickup outside the file's month": {
+        "rows": 582,
+        "pct_of_raw": 0.0
+      }
+    },
+    "clean_ratio_min": 0.9103,
+    "clean_ratio_max": 0.9395,
+    "clean_ratio_by_month": {
+      "2023-01": 0.9395,
+      "2023-02": 0.9368,
+      "2023-03": 0.9363,
+      "2023-04": 0.9349,
+      "2023-05": 0.933,
+      "2023-06": 0.9318,
+      "2023-07": 0.9322,
+      "2023-08": 0.9299,
+      "2023-09": 0.9142,
+      "2023-10": 0.9201,
+      "2023-11": 0.9249,
+      "2023-12": 0.9103
+    },
+    "all_passed_gate": true,
+    "min_clean_ratio_gate": 0.85,
+    "spark_version": "3.5.1"
+  },
+  "mart_rows_incl_codes_264_265": 791170,
+  "trips_codes_264_265": 319761,
+  "trips_codes_264_265_pct": 0.9,
+  "zones": 260,
+  "concentration": {
+    "top_1pct_zones_trip_share_pct": 14.9,
+    "top_5pct_zones_trip_share_pct": 48.2,
+    "top_10pct_zones_trip_share_pct": 76.3,
+    "top_20pct_zones_trip_share_pct": 97.9,
+    "top_50pct_zones_trip_share_pct": 99.8,
+    "busiest_zone": 132,
+    "busiest_zone_trips": 1887939
+  },
+  "nonzero_zone_hours": 778446,
+  "trips_per_nonzero_zone_hour": {
+    "mean": 45.29,
+    "median": 7.0,
+    "max": 863
+  },
+  "grid_cells": 2277600,
+  "grid_zero_share_pct": 65.82,
+  "grid_mean_trips": 15.479
+}

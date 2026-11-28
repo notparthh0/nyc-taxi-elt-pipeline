@@ -1,0 +1,306 @@
+{
+  "rows": 65512,
+  "trips": 2881138,
+  "zones": 254,
+  "trip_count_range": [
+    1,
+    654
+  ],
+  "trip_count_mean": 43.98,
+  "split": {
+    "train_until_inclusive": "2023-01-25",
+    "test_from": "2023-01-26",
+    "test_to": "2023-01-31",
+    "train_rows": 53013,
+    "test_rows": 12499
+  },
+  "model_temporal_5seeds": {
+    "rmse": 21.58,
+    "rmse_sd": 0.32,
+    "mae": 12.38,
+    "mae_sd": 0.24,
+    "r2": 0.9111,
+    "r2_sd": 0.0027,
+    "bias": -1.49,
+    "bias_sd": 0.01
+  },
+  "baselines_test": {
+    "training_mean": {
+      "rmse": 72.43,
+      "mae": 51.31,
+      "r2": -0.0011,
+      "bias": -2.39
+    },
+    "zone_mean": {
+      "rmse": 50.29,
+      "mae": 26.78,
+      "r2": 0.5173,
+      "bias": -1.58
+    },
+    "zone_hour_mean": {
+      "rmse": 29.02,
+      "mae": 13.76,
+      "r2": 0.8392,
+      "bias": -1.0
+    },
+    "zone_hour_weekday_mean": {
+      "rmse": 19.67,
+      "mae": 10.81,
+      "r2": 0.9262,
+      "bias": 2.23
+    },
+    "naive_lag24": {
+      "rmse": 32.23,
+      "mae": 14.1,
+      "r2": 0.8018,
+      "bias": 0.27
+    },
+    "seasonal_naive_lag168": {
+      "rmse": 15.34,
+      "mae": 7.62,
+      "r2": 0.9551,
+      "bias": 0.36
+    }
+  },
+  "E1_protocols": {
+    "random_80_20": {
+      "rmse": 21.44,
+      "rmse_sd": 0.38,
+      "mae": 12.52,
+      "mae_sd": 0.22,
+      "r2": 0.9087,
+      "r2_sd": 0.0023,
+      "bias": 0.09,
+      "bias_sd": 0.17
+    },
+    "random_5fold_cv": {
+      "rmse": 21.41,
+      "rmse_sd": 0.21,
+      "mae": 12.52,
+      "mae_sd": 0.2,
+      "r2": 0.9103,
+      "r2_sd": 0.0018,
+      "bias": -0.02,
+      "bias_sd": 0.02
+    },
+    "temporal_holdout": {
+      "rmse": 21.58,
+      "rmse_sd": 0.32,
+      "mae": 12.38,
+      "mae_sd": 0.24,
+      "r2": 0.9111,
+      "r2_sd": 0.0027,
+      "bias": -1.49,
+      "bias_sd": 0.01
+    },
+    "rolling_origin_daily": {
+      "rmse": 21.6,
+      "rmse_sd": 0.23,
+      "mae": 12.41,
+      "mae_sd": 0.22,
+      "r2": 0.911,
+      "r2_sd": 0.0019,
+      "bias": -1.5,
+      "bias_sd": 0.01
+    }
+  },
+  "E2_feature_sets": {
+    "A": {
+      "temporal": {
+        "rmse": 21.58,
+        "rmse_sd": 0.32,
+        "mae": 12.38,
+        "mae_sd": 0.24,
+        "r2": 0.9111,
+        "r2_sd": 0.0027,
+        "bias": -1.49,
+        "bias_sd": 0.01
+      },
+      "random_80_20": {
+        "rmse": 21.44,
+        "rmse_sd": 0.38,
+        "mae": 12.52,
+        "mae_sd": 0.22,
+        "r2": 0.9087,
+        "r2_sd": 0.0023,
+        "bias": 0.09,
+        "bias_sd": 0.17
+      }
+    },
+    "A+lags(1,2,24h)": {
+      "temporal": {
+        "rmse": 14.09,
+        "rmse_sd": 0.08,
+        "mae": 7.1,
+        "mae_sd": 0.01,
+        "r2": 0.9621,
+        "r2_sd": 0.0004,
+        "bias": 0.23,
+        "bias_sd": 0.02
+      },
+      "random_80_20": {
+        "rmse": 14.34,
+        "rmse_sd": 0.27,
+        "mae": 6.98,
+        "mae_sd": 0.03,
+        "r2": 0.9591,
+        "r2_sd": 0.0017,
+        "bias": 0.1,
+        "bias_sd": 0.04
+      }
+    },
+    "A+post-trip averages": {
+      "temporal": {
+        "rmse": 21.12,
+        "rmse_sd": 0.26,
+        "mae": 11.56,
+        "mae_sd": 0.07,
+        "r2": 0.9148,
+        "r2_sd": 0.0021,
+        "bias": 0.64,
+        "bias_sd": 0.04
+      },
+      "random_80_20": {
+        "rmse": 20.41,
+        "rmse_sd": 0.13,
+        "mae": 11.22,
+        "mae_sd": 0.04,
+        "r2": 0.9173,
+        "r2_sd": 0.0008,
+        "bias": 0.14,
+        "bias_sd": 0.24
+      }
+    },
+    "A+total revenue": {
+      "temporal": {
+        "rmse": 6.54,
+        "rmse_sd": 0.02,
+        "mae": 3.27,
+        "mae_sd": 0.04,
+        "r2": 0.9918,
+        "r2_sd": 0.0001,
+        "bias": 0.51,
+        "bias_sd": 0.04
+      },
+      "random_80_20": {
+        "rmse": 6.68,
+        "rmse_sd": 0.31,
+        "mae": 3.22,
+        "mae_sd": 0.08,
+        "r2": 0.9911,
+        "r2_sd": 0.0008,
+        "bias": -0.01,
+        "bias_sd": 0.08
+      }
+    }
+  },
+  "E3_zone_encoding": {
+    "integer_zone": {
+      "all": {
+        "rmse": 21.58,
+        "rmse_sd": 0.32,
+        "mae": 12.38,
+        "mae_sd": 0.24,
+        "r2": 0.9111,
+        "r2_sd": 0.0027,
+        "bias": -1.49,
+        "bias_sd": 0.01
+      },
+      "tiers": {
+        "high": {
+          "rmse": 27.53,
+          "rmse_sd": 0.37,
+          "mae": 16.91,
+          "mae_sd": 0.24,
+          "bias": -3.62,
+          "bias_sd": 0.09,
+          "mean_pred": 74.75,
+          "mean_pred_sd": 0.09
+        },
+        "medium": {
+          "rmse": 8.46,
+          "rmse_sd": 0.23,
+          "mae": 6.22,
+          "mae_sd": 0.22,
+          "bias": 1.0,
+          "bias_sd": 0.1,
+          "mean_pred": 3.91,
+          "mean_pred_sd": 0.1
+        },
+        "low": {
+          "rmse": 9.64,
+          "rmse_sd": 0.62,
+          "mae": 6.71,
+          "mae_sd": 0.37,
+          "bias": 2.78,
+          "bias_sd": 0.24,
+          "mean_pred": 3.88,
+          "mean_pred_sd": 0.24
+        }
+      }
+    },
+    "categorical_zone": {
+      "all": {
+        "rmse": 16.21,
+        "rmse_sd": 0.18,
+        "mae": 8.57,
+        "mae_sd": 0.16,
+        "r2": 0.9498,
+        "r2_sd": 0.0011,
+        "bias": -1.47,
+        "bias_sd": 0.01
+      },
+      "tiers": {
+        "high": {
+          "rmse": 21.19,
+          "rmse_sd": 0.22,
+          "mae": 13.06,
+          "mae_sd": 0.16,
+          "bias": -2.55,
+          "bias_sd": 0.01,
+          "mean_pred": 75.82,
+          "mean_pred_sd": 0.01
+        },
+        "medium": {
+          "rmse": 3.49,
+          "rmse_sd": 0.22,
+          "mae": 2.57,
+          "mae_sd": 0.14,
+          "bias": -0.1,
+          "bias_sd": 0.01,
+          "mean_pred": 2.81,
+          "mean_pred_sd": 0.01
+        },
+        "low": {
+          "rmse": 4.76,
+          "rmse_sd": 0.19,
+          "mae": 2.61,
+          "mae_sd": 0.16,
+          "bias": 0.28,
+          "bias_sd": 0.03,
+          "mean_pred": 1.38,
+          "mean_pred_sd": 0.03
+        }
+      }
+    },
+    "tier_info": {
+      "high": {
+        "zones": 51,
+        "test_rows": 7148,
+        "mean_actual": 78.37
+      },
+      "medium": {
+        "zones": 75,
+        "test_rows": 4269,
+        "mean_actual": 2.91
+      },
+      "low": {
+        "zones": 118,
+        "test_rows": 1082,
+        "mean_actual": 1.1
+      }
+    }
+  },
+  "E4_zero_share_test_grid_pct": 65.8,
+  "E4_test_grid_cells": 36576
+}

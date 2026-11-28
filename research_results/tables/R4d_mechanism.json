@@ -1,0 +1,38 @@
+{
+  "CAL_without_month": {
+    "ROLL": {
+      "mae": 3.515,
+      "rmse": 11.907
+    },
+    "BLOCK": {
+      "mae": 3.473,
+      "rmse": 11.847
+    },
+    "RAND": {
+      "mae": 3.362,
+      "rmse": 11.316
+    },
+    "rand_rmse_optimism_pct": 5.0,
+    "rand_mae_optimism_pct": 4.4
+  },
+  "DAY_without_month": {
+    "ROLL": {
+      "mae": 2.815,
+      "rmse": 9.846
+    },
+    "BLOCK": {
+      "mae": 2.793,
+      "rmse": 9.82
+    },
+    "RAND": {
+      "mae": 2.677,
+      "rmse": 9.158
+    },
+    "rand_rmse_optimism_pct": 7.0,
+    "rand_mae_optimism_pct": 4.9
+  },
+  "CAL_plus_had_trip_flag_ROLL": {
+    "mae": 3.516,
+    "rmse": 11.81
+  }
+}
